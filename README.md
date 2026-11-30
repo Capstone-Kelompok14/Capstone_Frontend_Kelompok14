@@ -3,7 +3,7 @@
 Frontend sistem outsourcing talent PT Intellisys IT Outsourcing: React (Vite), Tailwind CSS, React Router.
 Desain mengikuti mockup Stitch "Intellisys Talent Hub Design System".
 
-Backend (Laravel REST API) ada di repo terpisah: [Capstone_Backend_Kelompok14](https://github.com/Randy-ano/Capstone_Backend_Kelompok14). Ikuti `README.md`/`SETUP.md` di sana untuk menyiapkan backend, database, queue, dan scheduler.
+Backend (Laravel REST API) ada di repo terpisah: [Capstone_Backend_Kelompok14](https://github.com/Capstone-Kelompok14/Capstone_Backend_Kelompok14). Ikuti `README.md`/`SETUP.md` di sana untuk menyiapkan backend, database, queue, dan scheduler.
 
 Dokumentasi API (semua endpoint beserta contoh request/response): jalankan `php artisan scribe:generate` di repo backend lalu buka http://localhost:8000/docs. File OpenAPI ada di http://localhost:8000/docs.openapi dan koleksi Postman di http://localhost:8000/docs.postman.
 
@@ -94,4 +94,4 @@ src/
 
 ## Alur kerja tim
 
-Buat branch sendiri dari `main`, jangan commit langsung ke `main`. Nama branch `<jenis>/<nama-singkat>` dan format pesan commit `<jenis>: <deskripsi singkat>`, dengan jenis `fitur`, `perbaikan`, `pembaruan`, `test`, atau `dokumen` (contoh branch `fitur/talent-pool`, commit `fitur: halaman talent pool`). Jangan pakai kode Jira (`SCRUM-xx`). Selesai → push branch lalu buat Pull Request ke `main`.
+Buat branch sendiri dari `main`, jangan commit langsung ke `main`. Nama branch `<jenis>/SCRUM-<nomor>-<nama-singkat>` dan format pesan commit `SCRUM-<nomor> <jenis>: <deskripsi singkat>`, dengan jenis `fitur`, `perbaikan`, `pembaruan`, `test`, atau `dokumen` (contoh branch `fitur/SCRUM-11-talent-pool`, commit `SCRUM-11 fitur: halaman talent pool`). Kode Jira wajib (tiket utama, bukan subtask testing white box/black box); judul PR juga diawali kode Jira. Selesai → push branch lalu buat Pull Request ke `main`.
