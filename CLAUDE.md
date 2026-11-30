@@ -1,7 +1,7 @@
 # CLAUDE.md — Frontend Intellisys Talent Hub
 
 Frontend React untuk sistem outsourcing talent PT Intellisys (proyek capstone Kelompok 14).
-Backend (Laravel REST API) ada di repo terpisah `Randy-ano/Capstone_Kelompok14`. Di laptop Randy, letaknya di folder `..\backend`. Kontrak API, aturan bisnis, dan daftar endpoint per role ada di `BACKEND_SPEC.md` repo backend; baca bagian 7 (endpoint) dan 8 (contoh JSON) sebelum menyambungkan halaman ke API.
+Backend (Laravel REST API) ada di repo terpisah `Capstone-Kelompok14/Capstone_Backend_Kelompok14`. Di laptop Randy, letaknya di folder `..\backend`. Kontrak API, aturan bisnis, dan daftar endpoint per role ada di `BACKEND_SPEC.md` repo backend; baca bagian 7 (endpoint) dan 8 (contoh JSON) sebelum menyambungkan halaman ke API.
 
 ## Stack & perintah
 
@@ -39,15 +39,15 @@ Buka lewat `localhost:5173`, bukan `127.0.0.1`: CORS backend hanya mengizinkan o
 
 ## Alur kerja
 
-Jangan commit langsung ke `main`; kerja di branch sendiri lalu Pull Request. Jangan pakai kode Jira (`SCRUM-xx`) di branch maupun commit.
+Jangan commit langsung ke `main`; kerja di branch sendiri lalu Pull Request. Branch `<jenis>/SCRUM-<nomor>-<nama-singkat>`, commit `SCRUM-<nomor> <jenis>: <deskripsi>`, judul PR diawali kode Jira (tiket utama, bukan subtask testing; daftar di `../CLAUDE.md` bagian 3).
 
-- Format commit: `<jenis>: <deskripsi singkat dalam Bahasa Indonesia>`.
-- Nama branch: `<jenis>/<nama-singkat>`, contoh `fitur/talent-pool`, `perbaikan/login-error`.
+- Format commit: `SCRUM-<nomor> <jenis>: <deskripsi singkat dalam Bahasa Indonesia>`.
+- Nama branch: `<jenis>/SCRUM-<nomor>-<nama-singkat>`, contoh `fitur/SCRUM-11-talent-pool`, `perbaikan/SCRUM-28-email-domain-uji`.
 
 | Jenis | Dipakai saat | Contoh |
 |---|---|---|
-| `fitur` | menambah fitur/halaman/endpoint baru | `fitur: halaman talent pool dengan filter kompetensi` |
-| `perbaikan` | memperbaiki bug | `perbaikan: badge status tidak muncul di layar HP` |
-| `pembaruan` | mengubah/menyempurnakan yang sudah ada | `pembaruan: rapikan header dan hapus menu mockup` |
-| `test` | hanya menambah/mengubah test | `test: skenario filter kompetensi talent pool` |
-| `dokumen` | README, spec, DECISIONS, black box | `dokumen: catat keputusan rumus skor rekomendasi` |
+| `fitur` | menambah fitur/halaman/endpoint baru | `SCRUM-11 fitur: halaman talent pool dengan filter kompetensi` |
+| `perbaikan` | memperbaiki bug | `SCRUM-29 perbaikan: badge status tidak muncul di layar HP` |
+| `pembaruan` | mengubah/menyempurnakan yang sudah ada | `SCRUM-29 pembaruan: rapikan header dan hapus menu mockup` |
+| `test` | hanya menambah/mengubah test | `SCRUM-11 test: skenario filter kompetensi talent pool` |
+| `dokumen` | README, spec, DECISIONS, black box | `SCRUM-12 dokumen: catat keputusan rumus skor rekomendasi` |
